@@ -84,7 +84,7 @@ body {
 }
 
 .button.hf-button {
-  background-color: #ffd21e;
+  background-color: #ffe066;
   border-color: transparent;
   color: #1f2937;
   font-weight: 600;
@@ -92,7 +92,7 @@ body {
 
 .button.hf-button:hover,
 .button.hf-button:focus {
-  background-color: #ffc400;
+  background-color: #ffd83d;
   border-color: transparent;
   color: #1f2937;
 }
