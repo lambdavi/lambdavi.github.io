@@ -83,6 +83,25 @@ body {
   margin-bottom: 5px;
 }
 
+.button.hf-button {
+  background-color: #ffd21e;
+  border-color: transparent;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.button.hf-button:hover,
+.button.hf-button:focus {
+  background-color: #ffc400;
+  border-color: transparent;
+  color: #1f2937;
+}
+
+.button.hf-button .icon img {
+  width: 1.4em;
+  height: auto;
+}
+
 .dnerf {
   font-variant: small-caps;
 }
