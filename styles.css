@@ -129,6 +129,9 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .shot.edge{background:#f3f5fa}
 .shot img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
 .shot.contain img{object-fit:contain;padding:4px}
+.shot.gordon{background:#fbf1fa}
+.shot.gordon img{padding:0}
+.shot picture{display:contents}
 .papers li:hover .shot img{transform:scale(1.05)}
 .papers p{font-size:15px;line-height:1.45}
 .papers h3{margin:1px 0 4px;text-wrap:balance}
@@ -171,6 +174,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
   .topics li svg{width:100%;margin:0;padding:0}
   .papers li{grid-template-columns:88px minmax(0,1fr);gap:14px}
   .papers .shot{aspect-ratio:1}
+  .shot.gordon img{object-fit:cover;padding:0}
   .rows li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px}
 }
 
