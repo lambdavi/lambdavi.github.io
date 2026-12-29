@@ -1,323 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script>
-      (function () {
-        var saved = localStorage.getItem("theme");
-        var theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-        document.documentElement.setAttribute("data-theme", theme);
-      })();
-    </script>
-    <title>Davide Buoso</title>
-    <meta
-      name="description"
-      content="Davide Buoso is a PhD student at VANDAL, Polytechnic University of Turin, working on imitation learning, generative models, and perception for robots."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=affils3" />
-    <link rel="icon" href="favicon.ico?v=db" sizes="any" />
-    <link rel="icon" type="image/png" href="favicon.png?v=db" sizes="32x32" />
-  </head>
-  <body>
-    <a class="skip" href="#content">Skip to content</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Davide Buoso</title>
+  <meta name="description" content="Davide Buoso is a PhD student at VANDAL, Polytechnic University of Turin, developing representations and methods that help robots understand what they are asked to do and the scene they work in.">
+  <meta name="theme-color" content="#003399">
+  <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=modern30">
+  <link rel="icon" href="favicon.ico?v=db" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png?v=db" sizes="32x32">
+</head>
+<body id="top">
+  <a class="skip" href="#content">Skip to content</a>
 
-    <header class="top">
-      <div class="wrap top-inner">
-        <a class="wordmark" href="#top">Davide Buoso</a>
-        <div class="nav-tools">
-          <nav aria-label="Page">
-            <a href="#about">About</a>
-            <a href="#research">Research</a>
-            <a href="#news">News</a>
-            <a href="#publications">Publications</a>
-            <a href="#teaching">Teaching</a>
-          </nav>
-          <button type="button" class="theme" id="theme-toggle">Dark</button>
+  <header class="top">
+    <div class="wrap">
+      <a class="name" href="#top">Davide Buoso</a>
+      <nav class="nav" aria-label="Page"><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a></nav>
+      <button class="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg></button>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <section class="intro" aria-label="About">
+      <div class="who">
+        <img src="assets/web/portrait.webp" alt="" width="400" height="500">
+        <div>
+          <h1>Davide Buoso</h1>
+          <p class="role">3rd-year PhD student, VANDAL<br>Polytechnic University of Turin, Italy</p>
         </div>
       </div>
-    </header>
-
-    <main id="content">
-      <section class="intro wrap" id="about">
-        <div class="intro-row">
-        <div class="intro-copy">
-          <p class="kicker">Polytechnic University of Turin</p>
-          <h1 id="top">Davide Buoso</h1>
-          <p class="role">PhD student, VANDAL</p>
-          <p>
-            <span class="portrait"><img src="assets/portrait.jpg" alt="Davide Buoso" /></span>
-            I am from Turin. I graduated cum laude in Data Science and Engineering at the
-            <a href="https://www.polito.it/">Polytechnic University of Turin</a>.
-            I was a visiting student at the
-            <a href="https://www.ox.ac.uk/">University of Oxford</a>, working with the
-            <a href="https://torrvision.com/index.html">Torr Vision Group</a>
-            under Tim Franzmeyer and Philip Torr, in collaboration with the
-            <a href="https://ori.ox.ac.uk/">Oxford Robotics Institute</a>
-            and Daniele De Martini.
-          </p>
-          <p>
-            I am now a PhD student at
-            <a href="https://vandal.polito.it/">VANDAL</a>, Polytechnic University of Turin,
-            where I am lucky to be supervised by <a href="https://www.giuseppeaverta.me">Prof. Giuseppe Averta</a>.
-          </p>
-          <ul class="contact">
-            <li>
-              <a href="mailto:davide.buoso@polito.it" aria-label="Email">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.5 7.2 12 12.4l7.5-5.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/lambdavi" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.6s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1a3.6 3.6 0 0 1 .1 2.6 3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"/></svg>
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/BuosoDavide" aria-label="X">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 10.4 21.4 3h-1.6l-5.8 6.4L9.3 3H3.4l7 9.9L3.4 21h1.6l6.1-6.8L14.7 21h5.9l-7.3-10.6Zm-2.2 2.4-.7-1-5.6-7.8h2.4l4.5 6.3.7 1 5.9 8.2h-2.4l-4.8-6.7Z"/></svg>
-              </a>
-            </li>
-          </ul>
+      <div class="bio">
+          <p>I want robots to really understand what they are asked to do and the scene they work in. To get there, I develop representations and methods that ground their actions in language and vision. I am a PhD student at <a href="https://vandal.polito.it/">VANDAL</a> and a member of the <a href="https://ellis.eu/">ELLIS</a> network, supervised by <a href="https://www.giuseppeaverta.me">Prof. Giuseppe Averta</a> and Prof. Stefano Di Carlo.</p>
+          <p>My work includes representations that anchor robot policies to the geometry of objects (<a href="https://lambdavi.github.io/gap/">GAP</a>, IROS 2026) and training-free planning with vision-language models (<a href="https://lambdavi.github.io/select2plan/">Select2Plan</a>, <span class="nb">RA-L 2025</span>, <strong>Best Master’s Thesis Award</strong> at CVPL 2024).</p>
+          <p>Previously, I was a visiting student at the <a href="https://www.ox.ac.uk/">University of Oxford</a>, working with Philip Torr and Tim Franzmeyer (<a href="https://torrvision.com/index.html">Torr Vision Group</a>) and Daniele De Martini (<a href="https://ori.ox.ac.uk/">Oxford Robotics Institute</a>). I graduated cum laude in Data Science and Engineering in <a href="https://www.polito.it/">Turin</a>.</p>
+        <div class="reach">
+          <ul class="contact"><li><a href="mailto:davide.buoso@polito.it">Email</a></li><li><a href="https://github.com/lambdavi">GitHub</a></li><li><a href="https://x.com/BuosoDavide">X</a></li></ul>
+          <button class="play" id="play" type="button" aria-haspopup="dialog"><svg viewBox="0 0 34 26" aria-hidden="true"><path class="base" d="M23 25l1.5-7h5l1.5 7z"/><g class="arm"><path d="M27 17L20 4.5 8 9v4"/><path d="M4.5 17v-4h7v4"/></g><rect x="5" y="18" width="7" height="7" rx="1"/></svg>Play with the robot</button>
         </div>
-        <div class="news-slot">
-        <section id="news">
-            <h2>News</h2>
-            <div class="news-scroll">
-              <ol class="news">
-                <li>
-                  <time datetime="2026-10">Oct 2026</time>
-                  <p>Attended IROS 2026 in Pittsburgh.</p>
-                </li>
-                <li>
-                  <time datetime="2026-07">Jul 2026</time>
-                  <p>Attended the International Computer Vision Summer School (ICVSS).</p>
-                </li>
-                <li>
-                  <time datetime="2026-06">Jun 2026</time>
-                  <p>Attended ICRA 2026.</p>
-                </li>
-                <li>
-                  <time datetime="2025-04">Apr–Nov 2025</time>
-                  <p>Participated in the Venice Biennale and presented the Robotic Bartender project with researchers from Daniela Rus’s group.</p>
-                </li>
-                <li>
-                  <time datetime="2024-11">Nov 2024</time>
-                  <p>Started a PhD at VANDAL, Polytechnic University of Turin.</p>
-                </li>
-                <li>
-                  <time datetime="2024-09">Sep 2024</time>
-                  <p>Finished a visiting stay with the Torr Vision Group and the Oxford Robotics Institute.</p>
-                </li>
-                <li>
-                  <time datetime="2024-03">Mar 2024</time>
-                  <p>Joined the Torr Vision Group and the Oxford Robotics Institute as a visiting student.</p>
-                </li>
-              </ol>
-            </div>
-          </section>
-        </div>
-        </div>
-        <section id="research">
-          <h2>Research</h2>
-          <p class="proposition">Grounded, fast, and generalizable robot learning from 2D vision and language.</p>
-          <ol class="topics">
-            <li>
-              <h3>Grounded scene understanding</h3>
-              <p>Making sure robot policies use what they see and what they're told: linking words to objects, places and goals in the image, and detecting when policies fall back on shortcuts instead.</p>
-            </li>
-            <li>
-              <h3>Learning fast</h3>
-              <p>Adapting to new tasks from a few examples or none, using in-context learning, retrieval and pretrained foundation models instead of costly retraining.</p>
-            </li>
-            <li>
-              <h3>Learning better</h3>
-              <p>Representations and predictive models from 2D images and video that generalize beyond the training data: to new objects, layouts and instructions.</p>
-            </li>
-          </ol>
-        </section>
+      </div>
+      <section class="news" id="news">
+        <h2>News</h2>
+        <ol class="rows" tabindex="0" aria-label="News, scrollable">
+          <li><time datetime="2026-10">Oct 2026</time><p>Attended IROS 2026 in Pittsburgh.</p></li>
+          <li><time datetime="2026-07">Jul 2026</time><p>Attended the International Computer Vision Summer School (ICVSS).</p></li>
+          <li><time datetime="2026-06">Jun 2026</time><p>Attended ICRA 2026.</p></li>
+          <li><time datetime="2025-04">Apr–Nov 2025</time><p>Participated in the Venice Biennale and presented the Robotic Bartender project with researchers from Daniela Rus’s group.</p></li>
+          <li><time datetime="2024-11">Nov 2024</time><p>Started a PhD at VANDAL, Polytechnic University of Turin.</p></li>
+          <li><time datetime="2024-09">Sep 2024</time><p>Finished a visiting stay with the Torr Vision Group and the Oxford Robotics Institute.</p></li>
+          <li><time datetime="2024-03">Mar 2024</time><p>Joined the Torr Vision Group and the Oxford Robotics Institute as a visiting student.</p></li>
+        </ol>
       </section>
+    </section>
 
-      <section class="wrap block" id="publications">
+    <section id="research">
+      <div class="title"><h2>Research</h2><p>Grounded, fast, and generalizable robot learning from 2D vision and language.</p></div>
+      <ol class="topics">
+        <li>
+          <svg viewBox="-1 0 273 88.7" preserveAspectRatio="xMinYMax" aria-hidden="true"><text x="0" y="15">“the cup”</text><path class="hit draw" pathLength="1" d="M66 10C112 10 128 14 128 44"/><rect class="" x="24" y="56" width="32" height="32" rx="2"/><path class="on" d="M112 56H144V80a8 8 0 0 1-8 8H120a8 8 0 0 1-8-8ZM144 62h4a7 7 0 0 1 0 15h-4"/><circle cx="216" cy="72" r="16"/></svg>
+          <h3>Grounded scene understanding</h3>
+          <p>Making sure robot policies use what they see and what they're told: <strong>linking words to objects</strong>, places and goals in the image, and detecting when policies fall back on shortcuts instead.</p>
+        </li>
+        <li>
+          <svg viewBox="-1 0 273 88.7" preserveAspectRatio="xMinYMax" aria-hidden="true"><path stroke-dasharray="4 5" d="M6 87C120 86 190 66 258 30"/><path class="hit draw" pathLength="1" d="M6 87C34 87 30 20 112 15C160 12 210 11 258 11"/><circle class="dot" cx="24.0" cy="74.9" r="3.5"/><circle class="dot" cx="33.1" cy="61.1" r="3.5"/><circle class="dot" cx="44.5" cy="45.6" r="3.5"/><text x="50" y="58">few examples</text><text class="mute" x="222" y="76">many</text></svg>
+          <h3>Learning fast</h3>
+          <p>Adapting to new tasks from <strong>a few examples or none</strong>, using in-context learning, retrieval and pretrained foundation models instead of costly retraining.</p>
+        </li>
+        <li>
+          <svg viewBox="-1 0 273 88.7" preserveAspectRatio="xMinYMax" aria-hidden="true"><text class="mute" x="0" y="26">training data</text><path stroke-dasharray="4 5" d="M1 88V46a8 8 0 0 1 8-8H142a8 8 0 0 1 8 8V88"/><rect class="" x="12" y="56" width="32" height="32" rx="2"/><circle cx="76" cy="72" r="16"/><path d="M124 57l17 31h-34z"/><g class="go"><path class="hit" d="M160 72H188M182 66l6 6-6 6"/></g><path class="on pop" d="M210 72l9-16h18l9 16-9 16h-18z"/><text x="215" y="44">new</text></svg>
+          <h3>Learning better</h3>
+          <p>Representations and predictive models from 2D images and video that generalize <strong>beyond the training data</strong>: to new objects, layouts and instructions.</p>
+        </li>
+      </ol>
+    </section>
+
+      <section id="publications">
         <h2>Publications</h2>
         <ol class="papers">
-          <li>
-            <figure><a href="https://andreaprotopapa.github.io/graph-reward-learning/"><img class="thumb" src="assets/papers/gordon.png" alt="GORDON project page" /></a></figure>
-            <div>
-              <p class="year">2026</p>
-              <h3>GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation</h3>
-              <p class="authors">Andrea Protopapa, <strong>Davide Buoso</strong>, Francesca Pistilli, Georgia Chalvatzaki, Giuseppe Averta</p>
-              <p class="venue">IEEE Robotics and Automation Letters (RA-L)</p>
-              <p class="summary">
-                Object-centric graph rewards learned from action-free videos, used to split long-horizon manipulation into subtasks without manual segmentation.
-              </p>
-              <p class="links">
-                <a href="https://arxiv.org/abs/2608.03753">arXiv</a>
-                <a href="https://arxiv.org/pdf/2608.03753">PDF</a>
-                <a href="https://andreaprotopapa.github.io/graph-reward-learning/">Project page</a>
-              </p>
+        <li>
+          <a class="shot edge contain" href="https://andreaprotopapa.github.io/graph-reward-learning/"><img src="assets/web/gordon.webp" alt="GORDON project page" width="900" height="905" loading="lazy"></a>
+          <div>
+            <p class="when">2026 · IEEE Robotics and Automation Letters (RA-L)</p>
+            <h3>GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation</h3>
+            <p class="authors">Andrea Protopapa, <strong>Davide Buoso</strong>, Francesca Pistilli, Georgia Chalvatzaki, Giuseppe Averta</p>
+            <p class="summary">Object-centric graph rewards learned from action-free videos, used to split long-horizon manipulation into subtasks without manual segmentation.</p>
+            <div class="foot-row">
+              <p class="links"><a href="https://arxiv.org/abs/2608.03753">arXiv</a><a href="https://arxiv.org/pdf/2608.03753">PDF</a><a href="https://andreaprotopapa.github.io/graph-reward-learning/">Project page</a></p>
+              <div class="affils"><a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a><a class="mark tud" href="https://www.tu-darmstadt.de/" aria-label="TU Darmstadt"></a></div>
             </div>
-            <div class="affils" aria-label="Affiliations">
-              <a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a>
-              <a class="mark tud" href="https://www.tu-darmstadt.de/" aria-label="TU Darmstadt"></a>
-            </div>
-          </li>
-          <li>
-            <figure><a href="https://lambdavi.github.io/gap/"><img class="thumb" src="assets/papers/gap.png" alt="GAP project page" /></a></figure>
-            <div>
-              <p class="year">2026</p>
-              <h3>GAP: Geometric Anchor Pre-Training for Data-Efficient Visuomotor Learning of Manipulation Tasks</h3>
-              <p class="authors"><strong>Davide Buoso</strong>, Andrea Protopapa, Stefano Di Carlo, Francesca Pistilli, Giuseppe Averta</p>
-              <p class="venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</p>
-              <p class="summary">
-                A short, action-free warm-up that teaches a spatial adapter to lock onto object geometry, so a frozen vision model can learn manipulation from very few demonstrations.
-              </p>
+          </div>
+        </li>
+        <li>
+          <a class="shot" href="https://lambdavi.github.io/gap/"><img src="assets/web/gap.webp" alt="GAP project page" width="900" height="683" loading="lazy"></a>
+          <div>
+            <p class="when">2026 · IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</p>
+            <h3>GAP: Geometric Anchor Pre-Training for Data-Efficient Visuomotor Learning of Manipulation Tasks</h3>
+            <p class="authors"><strong>Davide Buoso</strong>, Andrea Protopapa, Stefano Di Carlo, Francesca Pistilli, Giuseppe Averta</p>
+            <p class="summary">A short, action-free warm-up that teaches a spatial adapter to lock onto object geometry, so a frozen vision model can learn manipulation from very few demonstrations.</p>
+            <div class="foot-row">
               <p class="links"><a href="https://lambdavi.github.io/gap/">Project page</a></p>
+              <div class="affils"><a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a></div>
             </div>
-            <div class="affils" aria-label="Affiliations">
-              <a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a>
+          </div>
+        </li>
+        <li>
+          <a class="shot" href="https://lambdavi.github.io/select2plan/"><img src="assets/web/s2p.webp" alt="Select2Plan project page" width="900" height="639" loading="lazy"></a>
+          <div>
+            <p class="when">2025 · IEEE Robotics and Automation Letters (RA-L)</p>
+            <h3>Select2Plan: Training-Free ICL-Based Planning through VQA and Memory Retrieval</h3>
+            <p class="authors"><strong>Davide Buoso</strong>, Luke Robinson, Giuseppe Averta, Philip Torr, Tim Franzmeyer, Daniele De Martini</p>
+            <p class="summary">High-level robot planning with an off-the-shelf vision-language model, structured visual questions, and a handful of in-context examples. No task-specific fine-tuning.</p>
+            <div class="foot-row">
+              <p class="links"><a href="https://lambdavi.github.io/select2plan/">Project page</a><a href="https://arxiv.org/pdf/2411.04006">PDF</a></p>
+              <div class="affils"><a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a><a class="mark oxford" href="https://www.ox.ac.uk/" aria-label="University of Oxford"></a></div>
             </div>
-          </li>
-          <li>
-            <figure><a href="https://lambdavi.github.io/select2plan/"><img class="thumb" src="assets/papers/s2p.png" alt="Select2Plan project page" /></a></figure>
-            <div>
-              <p class="year">2025</p>
-              <h3>Select2Plan: Training-Free ICL-Based Planning through VQA and Memory Retrieval</h3>
-              <p class="authors"><strong>Davide Buoso</strong>, Luke Robinson, Giuseppe Averta, Philip Torr, Tim Franzmeyer, Daniele De Martini</p>
-              <p class="venue">IEEE Robotics and Automation Letters (RA-L)</p>
-              <p class="summary">
-                High-level robot planning with an off-the-shelf vision-language model, structured visual questions, and a handful of in-context examples. No task-specific fine-tuning.
-              </p>
-              <p class="links">
-                <a href="https://lambdavi.github.io/select2plan/">Project page</a>
-                <a href="https://arxiv.org/pdf/2411.04006">PDF</a>
-              </p>
-            </div>
-            <div class="affils" aria-label="Affiliations">
-              <a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a>
-              <a class="mark oxford" href="https://www.ox.ac.uk/" aria-label="University of Oxford"></a>
-            </div>
-          </li>
-          <li>
-            <figure><a href="https://hdl.handle.net/11583/2987737"><img class="thumb" src="assets/papers/aruco.png" alt="ArUco markers record" /></a></figure>
-            <div>
-              <p class="year">2024</p>
-              <h3>Enhanced Localization of ArUco Markers for Autonomous Robotics: A Comparative Study</h3>
-              <p class="authors">Alessandro Minervini, <strong>Davide Buoso</strong>, Jean Carlos Quito Casas, Davide Fassio, Claudio Giuseppe Messina, Francesco Marino, Giorgio Guglieri</p>
-              <p class="venue">European Robotics Forum (ERF)</p>
+          </div>
+        </li>
+        <li>
+          <a class="shot edge contain" href="https://hdl.handle.net/11583/2987737"><img src="assets/web/aruco.webp" alt="ArUco markers record" width="900" height="561" loading="lazy"></a>
+          <div>
+            <p class="when">2024 · European Robotics Forum (ERF)</p>
+            <h3>Enhanced Localization of ArUco Markers for Autonomous Robotics: A Comparative Study</h3>
+            <p class="authors">Alessandro Minervini, <strong>Davide Buoso</strong>, Jean Carlos Quito Casas, Davide Fassio, Claudio Giuseppe Messina, Francesco Marino, Giorgio Guglieri</p>
+            <div class="foot-row">
               <p class="links"><a href="https://hdl.handle.net/11583/2987737">Record</a></p>
+              <div class="affils"><a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a></div>
             </div>
-            <div class="affils" aria-label="Affiliations">
-              <a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a>
-            </div>
-          </li>
-        </ol>
-
-        <h3 class="subhead">Course projects</h3>
-        <ol class="papers minor">
-          <li>
-            <figure><a href="https://github.com/lambdavi/SpanLuke"><img class="thumb" src="assets/papers/spanluke.png" alt="SpanLuke code" /></a></figure>
-            <div>
-              <p class="year">2024</p>
-              <h3>SpanLuke: Enhancing Legal NER using SpanMarker and LoRA</h3>
-              <p class="authors"><strong>Davide Buoso</strong>, Enrico Capuano, Andrea Caselli, Destiny Okpekpe</p>
-              <p class="links">
-                <a href="https://github.com/lambdavi/SpanLuke">Code</a>
-                <a href="https://github.com/lambdavi/SpanLuke/blob/main/media/Group12_DNLP.pdf">PDF</a>
-              </p>
-            </div>
-            <div class="affils" aria-label="Affiliations">
-              <a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a>
-            </div>
-          </li>
-          <li>
-            <figure><a href="https://github.com/lambdavi/SatDrive-SegFL"><img class="thumb" src="assets/papers/fed.png" alt="Federated learning code" /></a></figure>
-            <div>
-              <p class="year">2023</p>
-              <h3>Exploring Federated Learning for Semantic Segmentation in Autonomous Driving and Satellite Images</h3>
-              <p class="authors"><strong>Davide Buoso</strong>, Marco Castiglia, Giacomo Zuliani</p>
-              <p class="links">
-                <a href="https://github.com/lambdavi/SatDrive-SegFL">Code</a>
-                <a href="https://github.com/lambdavi/SatDrive-SegFL/blob/main/paper.pdf">PDF</a>
-              </p>
-            </div>
-            <div class="affils" aria-label="Affiliations">
-              <a class="mark polito" href="https://www.polito.it/" aria-label="Politecnico di Torino"></a>
-            </div>
-          </li>
+          </div>
+        </li>
         </ol>
       </section>
-
-      <section class="wrap block" id="teaching">
-        <h2>Teaching activities</h2>
-        <p class="lede">Teaching collaborator at Polytechnic University of Turin.</p>
-        <ol class="news">
-          <li>
-            <time datetime="2025">2025–Current</time>
-            <p><a href="https://josephav.github.io/robot_learning_course/">Robot Learning</a>, MSc Computer Engineering.</p>
-          </li>
-          <li>
-            <time datetime="2024">2024–2026</time>
-            <p>Programming Techniques, BSc Management Engineering.</p>
-          </li>
-          <li>
-            <time datetime="2025">2025–2026</time>
-            <p>Fundamentals of Artificial Intelligence, Machine and Deep Learning, MSc Data Science and Engineering.</p>
-          </li>
-          <li>
-            <time datetime="2024">2024–2025</time>
-            <p>Machine Learning and Deep Learning, MSc Data Science and Engineering.</p>
-          </li>
-          <li>
-            <time datetime="2024">2024–2025</time>
-            <p>Machine Learning for Mathematical Engineering, MSc Mathematical Engineering.</p>
-          </li>
+    <div class="main">
+      <section id="teaching">
+        <h2>Teaching</h2>
+        <p class="note">Teaching collaborator at Polytechnic University of Turin.</p>
+        <ol class="rows">
+          <li><time datetime="2025">2025–Current</time><p><a href="https://josephav.github.io/robot_learning_course/">Robot Learning</a>, MSc Computer Engineering.</p></li>
+          <li><time datetime="2024">2024–2026</time><p>Programming Techniques, BSc Management Engineering.</p></li>
+          <li><time datetime="2025">2025–2026</time><p>Fundamentals of Artificial Intelligence, Machine and Deep Learning, MSc Data Science and Engineering.</p></li>
+          <li><time datetime="2024">2024–2025</time><p>Machine Learning and Deep Learning, MSc Data Science and Engineering.</p></li>
+          <li><time datetime="2024">2024–2025</time><p>Machine Learning for Mathematical Engineering, MSc Mathematical Engineering.</p></li>
         </ol>
       </section>
-    </main>
+      <section id="reviewing">
+        <h2>Reviewing</h2>
+        <p class="note">Reviewer for robotics journals and conferences.</p>
+        <ol class="rows">
+          <li><span class="tag">RA-L</span><p>IEEE Robotics and Automation Letters</p></li>
+          <li><span class="tag">ICRA</span><p>IEEE International Conference on Robotics and Automation</p></li>
+          <li><span class="tag">IROS</span><p>IEEE/RSJ International Conference on Intelligent Robots and Systems</p></li>
+          <li><span class="tag">CoRL</span><p>Conference on Robot Learning</p></li>
+        </ol>
+      </section>
+    </div>
+  </main>
 
-    <script>
-      (function () {
-        var button = document.getElementById("theme-toggle");
-        function apply(theme) {
-          document.documentElement.setAttribute("data-theme", theme);
-          var dark = theme === "dark";
-          button.textContent = dark ? "Light" : "Dark";
-          button.setAttribute("aria-pressed", dark ? "true" : "false");
-          button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-        }
-        apply(document.documentElement.getAttribute("data-theme") || "light");
-        button.addEventListener("click", function () {
-          var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-          localStorage.setItem("theme", next);
-          apply(next);
-        });
-      })();
-    </script>
-    <footer class="wrap">
-      <p>Davide Buoso · Turin</p>
-      <ul class="contact">
-        <li>
-          <a href="mailto:davide.buoso@polito.it" aria-label="Email">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.5 7.2 12 12.4l7.5-5.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/lambdavi" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.6s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1a3.6 3.6 0 0 1 .1 2.6 3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://x.com/BuosoDavide" aria-label="X">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 10.4 21.4 3h-1.6l-5.8 6.4L9.3 3H3.4l7 9.9L3.4 21h1.6l6.1-6.8L14.7 21h5.9l-7.3-10.6Zm-2.2 2.4-.7-1-5.6-7.8h2.4l4.5 6.3.7 1 5.9 8.2h-2.4l-4.8-6.7Z"/></svg>
-          </a>
-        </li>
-      </ul>
-    </footer>
-  </body>
+  <dialog id="game" aria-label="Play with the robot">
+    <svg id="robot" viewBox="100 100 600 380" role="img" aria-label="A robot arm stacking coloured blocks by following written instructions"></svg>
+    <div class="strip">
+      <p id="say" aria-hidden="true"></p>
+      <form method="dialog"><button>Close</button></form>
+      <p class="hint">Move a block and the robot adapts.</p>
+    </div>
+  </dialog>
+
+  <footer class="wrap foot"><p>Davide Buoso · Turin</p><ul class="contact"><li><a href="mailto:davide.buoso@polito.it">Email</a></li><li><a href="https://github.com/lambdavi">GitHub</a></li><li><a href="https://x.com/BuosoDavide">X</a></li></ul></footer>
+  <script src="main.js?v=modern30"></script>
+</body>
 </html>

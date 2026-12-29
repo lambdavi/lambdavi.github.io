@@ -30,5 +30,9 @@ class Handler(SimpleHTTPRequestHandler):
         self.end_headers()
 
 
+class Server(ThreadingHTTPServer):
+    request_queue_size = 128  # the default of 5 drops images when a page loads many at once
+
+
 if __name__ == "__main__":
-    ThreadingHTTPServer(("127.0.0.1", 4173), Handler).serve_forever()
+    Server(("127.0.0.1", 4173), Handler).serve_forever()
